@@ -1,0 +1,17 @@
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\bin\Debug\net8.0\CSVSplitter.exe
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\bin\Debug\net8.0\CSVSplitter.deps.json
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\bin\Debug\net8.0\CSVSplitter.runtimeconfig.json
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\bin\Debug\net8.0\CSVSplitter.dll
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\bin\Debug\net8.0\CSVSplitter.pdb
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\bin\Debug\net8.0\CsvHelper.dll
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\obj\Debug\net8.0\CSVSplitter.csproj.AssemblyReference.cache
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\obj\Debug\net8.0\CSVSplitter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\obj\Debug\net8.0\CSVSplitter.AssemblyInfoInputs.cache
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\obj\Debug\net8.0\CSVSplitter.AssemblyInfo.cs
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\obj\Debug\net8.0\CSVSplitter.csproj.CoreCompileInputs.cache
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\obj\Debug\net8.0\CSVSplit.50FDF8DA.Up2Date
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\obj\Debug\net8.0\CSVSplitter.dll
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\obj\Debug\net8.0\refint\CSVSplitter.dll
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\obj\Debug\net8.0\CSVSplitter.pdb
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\obj\Debug\net8.0\CSVSplitter.genruntimeconfig.cache
+C:\Users\RamaHERMI\source\repos\CSVSplitter\CSVSplitter\obj\Debug\net8.0\ref\CSVSplitter.dll
